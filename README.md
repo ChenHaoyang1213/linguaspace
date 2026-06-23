@@ -1,31 +1,37 @@
-<p align="center">
-  <img src="https://img.shields.io/badge/LinguaSpace-语界-FF6A00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJMMiA3bDEwIDUgMTAtNS0xMC01ek0yIDE3bDEwIDUgMTAtNU0yIDEybDEwIDUgMTAtNSIgc3Ryb2tlPSJ3aGl0ZSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+" alt="LinguaSpace"/>
-  <img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Node.js-18+-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
-  <img src="https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
-  <img src="https://img.shields.io/badge/Ollama-Qwen3.5:9b-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-  <img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License"/>
-</p>
+<div align="center">
 
-<h1 align="center">🌏 语界 LinguaSpace</h1>
+<img src="asserts/intro-overview-hero-yunnan-ai.png" alt="LinguaSpace Banner" width="100%"/>
 
-<p align="center">
-  <strong>面向云南文旅场景的 AI 智能服务平台</strong><br/>
-  多语交互 · 智能导览 · 拍照识别 · AI 实训 · 导游协同
-</p>
+# 🌏 语界 LinguaSpace
 
-<p align="center">
-  <a href="#-项目简介">项目简介</a> ·
-  <a href="#-系统架构">系统架构</a> ·
-  <a href="#-功能亮点">功能亮点</a> ·
-  <a href="#-快速开始">快速开始</a> ·
-  <a href="#-技术栈">技术栈</a> ·
-  <a href="#-API-接口">API 接口</a> ·
-  <a href="#-项目结构">项目结构</a> ·
-  <a href="#-文档">文档</a>
-</p>
+### 面向云南文旅场景的 AI 智能服务平台
+
+**多语交互 · 智能导览 · 拍照识别 · AI 实训 · 导游协同**
+
+<br/>
+
+<img src="https://img.shields.io/badge/LinguaSpace-语界-FF6A00?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZD0iTTEyIDJMMiA3bDEwIDUgMTAtNS0xMC01ek0yIDE3bDEwIDUgMTAtNU0yIDEybDEwIDUgMTAtNSIgc3Ryb2tlPSJ3aGl0ZSIgZmlsbD0ibm9uZSIgc3Ryb2tlLXdpZHRoPSIyIi8+PC9zdmc+" alt="LinguaSpace"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/Node.js-18+-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React"/>
+<img src="https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker"/>
+<img src="https://img.shields.io/badge/Ollama-Qwen3.5:9b-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/License-MIT-yellow?style=flat-square" alt="License"/>
+<img src="https://img.shields.io/badge/API-80+-blueviolet?style=flat-square" alt="API Count"/>
+<img src="https://img.shields.io/badge/Pages-38-orange?style=flat-square" alt="Page Count"/>
+
+<br/>
+<br/>
+
+[📖 项目简介](#-项目简介) · [🏛️ 系统架构](#-系统架构) · [✨ 功能亮点](#-功能亮点) · [📸 项目截图](#-项目截图) · [🚀 快速开始](#-快速开始) · [🛠️ 技术栈](#-技术栈) · [📡 API 接口](#-api-接口) · [📁 项目结构](#-项目结构) · [📚 文档](#-文档)
+
+</div>
+
+<br/>
 
 ---
 
@@ -38,11 +44,11 @@
 ### 🎯 核心设计原则
 
 | 原则 | 说明 |
-|------|------|
-| **真实优先** | 后端能力缺失时明确显示"接口待接入"，不使用 mock data 伪装成功 |
-| **不降级** | MySQL / Redis / MinIO / Neo4j / Ollama 任一不可用时请求直接失败 |
-| **信任 RAG** | 检索分数低于阈值时返回"暂无可靠资料"，不编造内容 |
-| **术语一致** | 通过术语表确保彝语地名、非遗专名等翻译统一 |
+|:----:|------|
+| 🔒 **真实优先** | 后端能力缺失时明确显示"接口待接入"，不使用 mock data 伪装成功 |
+| 🚫 **不降级** | MySQL / Redis / MinIO / Neo4j / Ollama 任一不可用时请求直接失败 |
+| 🤖 **信任 RAG** | 检索分数低于阈值时返回"暂无可靠资料"，不编造内容 |
+| 📖 **术语一致** | 通过术语表确保彝语地名、非遗专名等翻译统一 |
 
 ### 🏗️ 四端协同
 
@@ -106,7 +112,7 @@ graph TB
     业务服务层 --> 数据与运维层
 ```
 
-### RAG 问答管道
+### 🔗 RAG 问答管道
 
 ```mermaid
 graph LR
@@ -128,7 +134,7 @@ graph LR
 ### 🧳 游客端 — 智能导览
 
 | 功能 | 说明 | 技术实现 |
-|------|------|----------|
+|:-----|:------|:--------|
 | 💬 **文本问答** | 多语文旅问答，支持流式输出 | RAG + LLM + 术语翻译 |
 | 🎤 **语音问答** | 浏览器录音 → 语音转写 → 智能回答 | MediaRecorder + faster-whisper |
 | 📷 **拍照识别** | 上传图片自动识别景点/文物/植物 | Qwen3-VL 视觉理解 + RAG |
@@ -139,7 +145,7 @@ graph LR
 ### 🎓 学生端 — AI 实训
 
 | 功能 | 说明 |
-|------|------|
+|:-----|:------|
 | 🎯 **虚拟带团** | 模拟真实场景中的游客提问 |
 | 🎙️ **语音讲解提交** | 录制讲解内容供 AI 评分 |
 | 📊 **训练报告** | LLM-as-Judge 多维度评分（知识准确性、语言表达、互动技巧） |
@@ -148,7 +154,7 @@ graph LR
 ### 🧑‍🏫 导游端 — 人机协同
 
 | 功能 | 说明 |
-|------|------|
+|:-----|:------|
 | 👀 **会话监控** | 实时查看游客与 AI 的对话 |
 | 🤝 **人工接管** | 一键接管 AI 对话，真人介入 |
 | ✏️ **内容修正** | 标记并修正 AI 的错误回答 |
@@ -158,7 +164,7 @@ graph LR
 ### ⚙️ 管理端 — 知识运营
 
 | 功能 | 说明 |
-|------|------|
+|:-----|:------|
 | 📄 **文档管理** | 上传、切分、向量化、版本管理 |
 | 🔍 **图谱管理** | 管理景点、民族、节庆、非遗等实体关系 |
 | 📝 **术语表** | 维护多语专有名词翻译一致性 |
@@ -167,16 +173,78 @@ graph LR
 
 ---
 
+## 📸 项目截图
+
+<div align="center">
+
+### 项目概览
+
+<img src="asserts/intro-overview-hero-yunnan-ai.png" alt="项目首页 Hero" width="80%"/>
+
+<br/><br/>
+
+### 多语智能导览
+
+<img src="asserts/intro-feature-multilingual-tour.png" alt="多语导览" width="80%"/>
+
+<br/><br/>
+
+### AI 导游实训
+
+<img src="asserts/intro-feature-ai-guide-training.png" alt="AI 实训" width="80%"/>
+
+<br/><br/>
+
+### 文化知识图谱
+
+<img src="asserts/intro-feature-cultural-knowledge-graph.png" alt="知识图谱" width="80%"/>
+
+<br/><br/>
+
+### 可信 RAG 管道
+
+<img src="asserts/intro-feature-trusted-rag.png" alt="RAG 管道" width="80%"/>
+
+<br/><br/>
+
+### 拍照识别场景
+
+<img src="asserts/intro-scenario-photo-recognition.png" alt="拍照识别" width="80%"/>
+
+<br/><br/>
+
+### 人机协同场景
+
+<img src="asserts/intro-scenario-human-guide-handoff.png" alt="人机协同" width="80%"/>
+
+<br/><br/>
+
+### 路线推荐
+
+| 美食路线 | 文化遗产路线 | 摄影路线 |
+|:--------:|:----------:|:-------:|
+| <img src="asserts/route-food.png" alt="美食路线" width="90%"/> | <img src="asserts/route-heritage.png" alt="文化遗产路线" width="90%"/> | <img src="asserts/route-photography.png" alt="摄影路线" width="90%"/> |
+
+<br/>
+
+### 游客端首页
+
+<img src="asserts/tourist-home-banner.png" alt="游客端首页" width="80%"/>
+
+</div>
+
+---
+
 ## 🚀 快速开始
 
 ### 前置条件
 
 | 依赖 | 版本要求 | 说明 |
-|------|---------|------|
-| Python | ≥ 3.10 | 后端运行环境 |
-| Node.js | ≥ 18 | 前端构建环境 |
-| Docker Desktop | 最新版 | 基础设施容器化 |
-| Ollama | 最新版 | 本地模型推理 |
+|:----:|:--------:|:-----|
+| ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?style=flat-square&logo=python&logoColor=white) | ≥ 3.10 | 后端运行环境 |
+| ![Node.js](https://img.shields.io/badge/Node.js-18+-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white) | ≥ 18 | 前端构建环境 |
+| ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) | 最新版 | 基础设施容器化 |
+| ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) | 最新版 | 本地模型推理 |
 
 **安装 AI 模型：**
 
@@ -195,13 +263,17 @@ ollama pull qwen3-vl:4b
 start-linguaspace.bat
 ```
 
-启动脚本会自动完成：
+<details>
+<summary>📋 启动脚本自动完成以下步骤</summary>
+
 1. 安装后端 Python 依赖
 2. 拉起 Docker 基础设施（MySQL / PostgreSQL+pgvector / Redis / MinIO / Neo4j）
 3. 检查 Ollama 模型可用性
 4. 引导 MySQL 种子数据
 5. 启动 FastAPI 后端（端口 8000）
 6. 启动 Vite 前端（端口 5173-5190 自动选择）
+
+</details>
 
 ### 停止服务
 
@@ -211,13 +283,13 @@ start-linguaspace.bat
 
 ### 访问入口
 
-| 服务 | 地址 |
-|------|------|
-| 🌐 前端页面 | `http://localhost:5173` |
-| 📚 API 文档 (Swagger) | `http://localhost:8000/docs` |
-| 💚 健康检查 | `http://localhost:8000/api/health` |
-| 📦 MinIO 控制台 | `http://localhost:9001` |
-| 🕸️ Neo4j 浏览器 | `http://localhost:7474` |
+| 服务 | 地址 | 说明 |
+|:----:|:-----|:-----|
+| 🌐 | `http://localhost:5173` | 前端页面 |
+| 📚 | `http://localhost:8000/docs` | API 文档 (Swagger) |
+| 💚 | `http://localhost:8000/api/health` | 健康检查 |
+| 📦 | `http://localhost:9001` | MinIO 控制台 |
+| 🕸️ | `http://localhost:7474` | Neo4j 浏览器 |
 
 ### 环境变量
 
@@ -228,11 +300,16 @@ VITE_API_BASE_URL=http://localhost:8000
 VITE_WS_BASE_URL=ws://localhost:8000
 ```
 
+<details>
+<summary>⚙️ 后端环境变量（点击展开）</summary>
+
 后端环境变量参见 `.env.example`，支持配置：
 - LLM Provider（默认 Ollama，可选 OpenAI 兼容接口）
 - 数据库连接参数
 - 文件存储配置
 - 日志级别
+
+</details>
 
 ---
 
@@ -241,18 +318,18 @@ VITE_WS_BASE_URL=ws://localhost:8000
 ### 前端
 
 | 技术 | 版本 | 用途 |
-|------|------|------|
-| React | 18.3 | UI 框架 |
-| TypeScript | 5.7 | 类型安全 |
-| Vite | 6.0 | 构建工具 |
+|:----:|:----:|:-----|
+| ![React](https://img.shields.io/badge/React-18-61DAFB?style=flat-square&logo=react&logoColor=black) | 18.3 | UI 框架 |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-5.7-3178C6?style=flat-square&logo=typescript&logoColor=white) | 5.7 | 类型安全 |
+| ![Vite](https://img.shields.io/badge/Vite-6.0-646CFF?style=flat-square&logo=vite&logoColor=white) | 6.0 | 构建工具 |
 | React Router | 6.28 | 嵌套路由 |
 | Lucide React | 0.468 | 图标库 |
 
 ### 后端
 
 | 技术 | 版本 | 用途 |
-|------|------|------|
-| FastAPI | 0.115 | API 框架 |
+|:----:|:----:|:-----|
+| ![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?style=flat-square&logo=fastapi&logoColor=white) | 0.115 | API 框架 |
 | Uvicorn | 0.34 | ASGI 服务器 |
 | HTTPX | 0.28 | HTTP 客户端 |
 | PyMySQL | 1.1 | MySQL 连接器 |
@@ -260,7 +337,7 @@ VITE_WS_BASE_URL=ws://localhost:8000
 ### AI 模型
 
 | 模型 | 用途 | 部署方式 |
-|------|------|----------|
+|:----:|:-----|:--------:|
 | Qwen3.5:9b | 文本生成、问答、实训评分 | Ollama |
 | Qwen3-VL:4b | 图像识别、视觉问答 | Ollama |
 | faster-whisper | 语音识别 (ASR) | 本地加载 |
@@ -269,7 +346,7 @@ VITE_WS_BASE_URL=ws://localhost:8000
 ### 基础设施
 
 | 服务 | 端口 | 用途 |
-|------|------|------|
+|:----:|:----:|:-----|
 | MySQL 8.4 | 3307 | 业务数据与运行时存储 |
 | PostgreSQL 16 + pgvector | 5432 | 向量数据库 |
 | Redis 7 | 6379 | 缓存 |
@@ -285,10 +362,10 @@ VITE_WS_BASE_URL=ws://localhost:8000
 ### 游客端接口
 
 <details>
-<summary>展开查看 (18 个接口)</summary>
+<summary>📱 展开查看 (18 个接口)</summary>
 
 | 方法 | 路径 | 说明 |
-|------|------|------|
+|:----:|:-----|:-----|
 | GET | `/api/content/guide` | 导览内容 |
 | GET | `/api/content/routes` | 路线列表 |
 | POST | `/api/sessions` | 创建会话 |
@@ -313,10 +390,10 @@ VITE_WS_BASE_URL=ws://localhost:8000
 ### 导游端接口
 
 <details>
-<summary>展开查看 (11 个接口)</summary>
+<summary>🧑‍🏫 展开查看 (11 个接口)</summary>
 
 | 方法 | 路径 | 说明 |
-|------|------|------|
+|:----:|:-----|:-----|
 | GET | `/api/collaboration/sessions` | 协作会话 |
 | GET | `/api/collaboration/corrections` | 修正记录 |
 | GET | `/api/collaboration/cases` | 案例列表 |
@@ -334,10 +411,10 @@ VITE_WS_BASE_URL=ws://localhost:8000
 ### 知识库 & 系统管理
 
 <details>
-<summary>展开查看 (~50 个接口)</summary>
+<summary>⚙️ 展开查看 (~50 个接口)</summary>
 
 | 分类 | 方法 | 路径 | 说明 |
-|------|------|------|------|
+|:----:|:----:|:-----|:-----|
 | 认证 | POST | `/api/auth/login` | 登录 |
 | 用户 | GET/POST | `/api/users` | 用户管理 |
 | 用户 | PUT | `/api/users/:id/status` | 状态变更 |
@@ -376,7 +453,7 @@ VITE_WS_BASE_URL=ws://localhost:8000
 LinguaSpace 采用 **双视觉体系**，针对不同场景提供差异化体验：
 
 | 体系 | 适用模块 | 风格特征 |
-|------|---------|----------|
+|:----:|:--------:|:--------|
 | 🏞️ **文旅沉浸式** | `/intro` `/tourist` `/guide` | 孔雀蓝 + 暖金色、Hero 大图、旅行杂志式卡片、玻璃浮层 |
 | 🖥️ **科技后台式** | `/knowledge` `/system` | 简洁深色侧边栏、状态卡片、数据表格、图谱可视化画布 |
 
@@ -447,7 +524,7 @@ linguaspace/
 访问 `/` 时自动跳转到 `/intro/overview`。
 
 | 一级模块 | 路径 | 子页面数 | 说明 |
-|----------|------|:------:|------|
+|:--------:|:-----|:--------:|:-----|
 | 🏠 项目介绍 | `/intro` | 5 | 项目概览、架构、功能、场景、路线图 |
 | 🧳 游客端 | `/tourist` | 7 | 首页、文字问答、语音问答、图片问答、路线、文化贴士、历史 |
 | 🧑‍🏫 导游端 | `/guide` | 7 | 工作台、会话监控、会话详情、接管、修正、案例、个人 |
@@ -460,7 +537,7 @@ linguaspace/
 ## 📚 文档
 
 | 文档 | 说明 |
-|------|------|
+|:------|:-----|
 | `docs/LinguaSpace_frontend_page_design.md` | 完整页面设计与验收标准 |
 | `docs/frontend-implementation-plan.md` | 逐页接口映射、阶段进度和复查项 |
 | `docs/reference-analysis.md` | 参考网页提炼与原创转化方案 |
@@ -513,6 +590,12 @@ python -m pytest
 
 ---
 
-<p align="center">
-  <sub>Built with ❤️ for Yunnan's cultural heritage</sub>
-</p>
+<div align="center">
+
+<sub>Built with ❤️ for Yunnan's cultural heritage</sub>
+
+<br/>
+
+**LinguaSpace** · 让 AI 成为文旅的桥梁
+
+</div>
